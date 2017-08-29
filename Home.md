@@ -1,0 +1,22 @@
+# **Languages (Interactive) Wiki**  
+  
+_Welcome to our digital home._  
+
+
+
+Here is the [syllabus](https://github.com/berkz/DDA617/wiki/Syllabus).  
+
+Here you can download the [readings](https://github.com/berkz/DDA617/wiki/Readings).  
+  
+Here you can find the [class notes](https://github.com/berkz/DDA617/wiki/Class-Notes).  
+  
+And [resources](https://github.com/berkz/DDA617/wiki/Resources).  
+  
+[Things to See](https://github.com/berkz/DDA617/wiki/Things-to-See).
+
+### Assignments:  
+[Week 1 (8/29)](https://github.com/berkz/DDA617/wiki/Assignment-Week-1)  
+  
+###  Class Repositories:       
+(Coming soon)  
+
