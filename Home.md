@@ -1,4 +1,4 @@
-# **Languages (Interactive) Wiki**  
+# **Languages (Animation) Wiki**  
   
 _Welcome to our digital home._  
 
