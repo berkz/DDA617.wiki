@@ -90,7 +90,7 @@ TECHNIQUE
   
 **WEEK 3: 9/12**   
 TOPIC   
-* Interactive Images and Drawing Machines   
+* Interactive Images, Animations, and Drawing Machines   
 * Starting to define our terms: Dynamic vs Interactive vs Reactive vs Participatory vs Generative   
 * Why use GitHub?  
   
