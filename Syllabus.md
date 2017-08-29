@@ -195,7 +195,7 @@ TECHNIQUE
 * TBD, related to final projects
   
   
-**WEEK 14: 112/5**   
+**WEEK 14: 12/5**   
 TOPIC   
 * TBD, related to final projects
   
