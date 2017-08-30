@@ -5,7 +5,7 @@ Pratt Institute: School of Art + Design
   
 ### COURSE INFORMATION  
 Tuesday, 5‐7:50  
-Myrtle Hall, Room 4E-05 
+Myrtle Hall, Room 4E-08 (as of 8/29)
 Instructor: Allison Berkoy   
 Contact: aberkoy@pratt.edu     
 Office Hours by appointment    
