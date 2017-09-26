@@ -14,7 +14,7 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
   
 [Things to See](https://github.com/berkz/DDA617/wiki/Things-to-See).  
   
-[Getting Started with GitHub](https://github.com/berkz/DDA617/wiki/Getting-Started-with-GitHub)  
+[Getting Started with GitHub.](https://github.com/berkz/DDA617/wiki/Getting-Started-with-GitHub)  
 
 ### Assignments:  
 [Week 1 (8/29)](https://github.com/berkz/DDA617/wiki/Assignment-Week-1)  
