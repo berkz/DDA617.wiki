@@ -24,4 +24,10 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Week 5 (9/26)](https://github.com/berkz/DDA617/wiki/Assignment-Week-5)  
   
 ###  Class Repositories:       
-(Coming soon)  
+[Jun](https://github.com/a619130403/Languages_Jun)  
+[Anshuo](https://github.com/AnshuoWu/Languages_Anshuo)   
+[Maggie](https://github.com/millieminou/Languages_Maggie)  
+[John](https://github.com/Jwise5/Languages_John)      
+[Shuhei](https://github.com/Shuhei-Matsuyama/Languages_Shuhei)  
+[Christa](https://github.com/ChristaCarr/Languages_Christa)    
+[Jason](https://github.com/0yaji/Languages_Jason)  
