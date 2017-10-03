@@ -22,5 +22,10 @@ Free
 [Rosa Menkman: Behind White Shadows](http://transfergallery.com/behind-white-shadows-rosa-menkman/)    
 September 9 - October 14, 2017  
 at [Transfer Gallery](http://transfergallery.com)  
-Free
+Free  
+  
+[Sonic Arcade: Shaping Space with Sound](http://madmuseum.org/sonic-arcade-shaping-space-with-sound)  
+September 14 - February 25, 2017  
+at [Museum of Arts and Design](http://madmuseum.org)  
+Free with Pratt ID
   
