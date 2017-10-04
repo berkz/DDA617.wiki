@@ -15,14 +15,14 @@ Presentation: [Algorithmic Art](https://www.dropbox.com/s/8jysvh01a44dpvr/Algori
   
 **Phrasal Template**    
 Like [Mad Libs](https://en.wikipedia.org/wiki/Mad_Libs).       
-Downloadable Mad Libs examples: http://www.madlibs.com/printables     
+([Downloadable Mad Libs examples](http://www.madlibs.com/printables))       
 
-The first example of a computer based text generator is Loveletter by Christopher Strachey (1952).   
-This version is adapted for the internet: http://www.gingerbeardman.com/loveletter/         
+The first example of a computer based text generator is Loveletter by Christopher Strachey (1952):   
+[This version is adapted for the internet.](http://www.gingerbeardman.com/loveletter/)     
 
 Other examples using phrasal templates...      
-Art Critique Generator: http://www.pixmaven.com/phrase_generator.html   
-Machine Imagined Art: http://www.shardcore.org/cgi-bin/getArtwork.pl       
+[Art Critique Generator](http://www.pixmaven.com/phrase_generator.html)     
+[Machine Imagined Art](http://www.shardcore.org/cgi-bin/getArtwork.pl)         
 (Notice how these examples use a Mad Libs type structure, but simplified,   
 with numbers and clicks as opposed to user-created text inputs.)
       
@@ -32,18 +32,18 @@ Like a Wiki.
 
 Hyperlinks are used in this electronic literature example,   
 described as an “interactive, non-linear, multi-valent narrative, a storyspace that is unstable”:   
-The Jew's Daughter, by Judd Morrissey: http://www.thejewsdaughter.com    
+[The Jew's Daughter](http://www.thejewsdaughter.com), by Judd Morrissey     
  
 Hyperlink structure using images (made for YouTube, but this could be made in Processing):   
-Karsmashians, by Hannah Epstein: https://youtu.be/GotYUP5UOm8  
+[Karsmashians](https://youtu.be/GotYUP5UOm8), by Hannah Epstein
     
 
 **Branching**  
 Like Choose Your Own Adventure ([CYOA](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure)).     
 
-Check out some CYOA Analysis (a fun and eye-glazing analysis of popular CYOA books):  http://samizdat.cc/cyoa/     
+Check out some [CYOA Analysis](http://samizdat.cc/cyoa/) (a fun and eye-glazing analysis of popular CYOA books)   
 
-Coming Out Simulator, by Nicky Case: https://ncase.itch.io/coming-out-simulator-2014  
+[Coming Out Simulator](https://ncase.itch.io/coming-out-simulator-2014), by Nicky Case 
     
 
 **Narrative Structures and Multiple State Systems**  
@@ -57,4 +57,3 @@ _Question: how might these interactive narrative structures be adapted for a pur
 **And.... This week's Inspiration Break**  
 Lillian Schwartz - The Artist and the Computer [Part 1](https://youtu.be/diLa2lig3dw) and [Part 2](https://youtu.be/yiHv6UTU7nY)  
 [More Lillian Schwartz films](http://lillian.com/films/)   
-
