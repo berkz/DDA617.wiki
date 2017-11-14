@@ -12,4 +12,4 @@ In Processing, go to File--> Examples and scroll down to the library folders.
 Play around with the included examples. Modify them and try out your own sound and video files.  
   
 **Final Project Proposals**   
-Check out the Final Projects page on our wiki.  Proposals are due by the beginning of our next class, 11/21.
+Check out the [Final Projects](https://github.com/berkz/DDA617/wiki/Final-Projects) page on our wiki.  Proposals are due by the beginning of our next class, 11/21.
