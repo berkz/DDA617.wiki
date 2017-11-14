@@ -1,6 +1,6 @@
 
 **p5**  
-Further explore the examples and tutorials on [https://p5js.org](https://p5js.org).   
+Explore the [examples](https://p5js.org/examples/) and [reference](https://p5js.org/reference/) on [https://p5js.org](https://p5js.org).   
 Translate at least one of your Processing sketches to p5.js and post to [https://www.openprocessing.org](https://www.openprocessing.org).    
 Note that not all browsers support JavaScript. Chrome is recommended.  
 Send link of you sketch, or sketches, to aberkoy@pratt.edu by the beginning of our next class. 
