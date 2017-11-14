@@ -25,7 +25,9 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Week 6 / midterm (10/3)](https://github.com/berkz/DDA617/wiki/Week-6-(midterm-assigned))    
 [Week 7 (10/17)](https://github.com/berkz/DDA617/wiki/Assignment-Week-7)  
 [Week 9 (10/31)](https://github.com/berkz/DDA617/wiki/Assignment-Week-9)   
-[Week 10 (11/7)](https://github.com/berkz/DDA617/wiki/Assignment-Week-10)   
+[Week 10 (11/7)](https://github.com/berkz/DDA617/wiki/Assignment-Week-10)     
+[Week 11 (11/14)]()  
+[Final Projects](https://github.com/berkz/DDA617/wiki/Final-Projects)  
   
 ###  Class Repositories:       
 [Jun](https://github.com/a619130403/Languages_Jun)  
