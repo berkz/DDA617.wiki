@@ -1,6 +1,6 @@
 
 Congratulations! You have been selected to submit to the DDA LANGUAGES (ANIMATION!) FINAL PROJECTS EXHIBITION!!!   
-The exhibition opens and closes on December 12, with a reception held from 5-7:50 PM!
+The exhibition opens and closes on December 12, with a reception held at Myrtle Hall, Room 4E-08, from 5-7:50 PM!  
 
 We are accepting screen-based works that push the boundaries of code-driven animation: that means your work!
 
