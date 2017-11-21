@@ -29,12 +29,22 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Week 11 (11/14)](https://github.com/berkz/DDA617/wiki/Assignment-Week-11)    
 [Final Projects](https://github.com/berkz/DDA617/wiki/Final-Projects)  
   
-###  Class Repositories:       
+###  Class GitHub Repositories:       
 [Jun](https://github.com/a619130403/Languages_Jun)  
-[Anshuo](https://github.com/AnshuoWu/Languages_Anshuo)   
+[Aaron](https://github.com/AnshuoWu/Languages_Anshuo)   
 [Maggie](https://github.com/millieminou/Languages_Maggie)  
 [John](https://github.com/Jwise5/Languages_John)      
 [Shuhei](https://github.com/Shuhei-Matsuyama/Languages_Shuhei)  
 [Christa](https://github.com/ChristaCarr/Languages_Christa)    
 [Jason](https://github.com/0yaji/Languages_Jason)      
-[Chang](https://github.com/sailingsilently/Processing)
+[Chang](https://github.com/sailingsilently/Processing)  
+  
+###  OpenProcessing sketches:    
+[Jun]()  
+[Aaron](https://www.openprocessing.org/sketch/477282)   
+[Maggie]()  
+[John]()      
+[Shuhei]()  
+[Christa](https://www.openprocessing.org/sketch/477256)    
+[Jason](https://www.openprocessing.org/sketch/477316)      
+[Chang]()
