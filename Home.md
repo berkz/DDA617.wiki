@@ -42,9 +42,9 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 ###  OpenProcessing sketches:    
 [Jun](https://www.openprocessing.org/sketch/478205)  
 [Aaron](https://www.openprocessing.org/sketch/477282)   
-[Maggie]()  
+[Maggie]( https://www.openprocessing.org/sketch/478179)  
 [John]()      
-[Shuhei]()  
+[Shuhei](https://www.openprocessing.org/sketch/477075)  
 [Christa](https://www.openprocessing.org/sketch/477256)    
 [Jason](https://www.openprocessing.org/sketch/477316)      
 [Chang]()
