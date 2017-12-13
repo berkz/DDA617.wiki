@@ -31,7 +31,7 @@ Add proposals to GitHub as a new page on your Wiki called "final project proposa
 
 
 ## Final Portfolios 
-Revisions to past assignments will be accepted until December 12. Do not delete/replace any of the assignments, but add changes as commits. 
+Revisions to past assignments will be accepted until December 16. Do not delete/replace any of the assignments, but add changes as commits. 
 
 ## Final Project Documentation 
 Create a new page on your GitHub Wiki for documenting your final project, called "Final Project Documentation".   
@@ -48,7 +48,7 @@ Include the following:
 * November 28- demo #1 (present project progress)
 * December 5- demo #2 (present project progress) 
 * December 12- exhibition / final class
-* December 14- final project documentation due / portfolio of semester work due on GitHub
+* December 16- final project documentation due / portfolio of semester work due on GitHub
 
 Think about these dates, and make sure to scale the project so that it can be completed in this time frame!
 
