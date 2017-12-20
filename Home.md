@@ -40,7 +40,7 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Chang](https://github.com/sailingsilently/Processing)  
   
 ###  OpenProcessing sketches:    
-[Jun](https://www.openprocessing.org/sketch/478205)  
+[Jun #1](https://www.openprocessing.org/sketch/478205), [Jun #2](https://www.openprocessing.org/sketch/478264), 
 [Aaron](https://www.openprocessing.org/sketch/477282)   
 [Maggie]( https://www.openprocessing.org/sketch/478179)  
 [John](https://www.openprocessing.org/sketch/477254)      
