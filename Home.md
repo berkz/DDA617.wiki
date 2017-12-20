@@ -40,13 +40,11 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Chang](https://github.com/sailingsilently/Processing)  
   
 ### Final Projects:  
-[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun), [Aaron](https://github.com/AnshuoWu/Languages_Anshuo/wiki/Final-Project-Documentation), [Maggie](https://github.com/millieminou/Languages_Maggie/wiki/Final-Project-Documentation), [John](https://github.com/Jwise5/Languages_John/wiki/Final-Project-Documentation)  
+[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun), [Aaron](https://github.com/AnshuoWu/Languages_Anshuo/wiki/Final-Project-Documentation), [Maggie](https://github.com/millieminou/Languages_Maggie/wiki/Final-Project-Documentation), [John](https://github.com/Jwise5/Languages_John/wiki/Final-Project-Documentation), [Shuhei](https://github.com/Shuhei-Matsuyama/Languages_Shuhei/wiki/Shuhei_Matsuyama_Final_Project)  
   
 ###  OpenProcessing sketches:    
 [Jun #1](https://www.openprocessing.org/sketch/478205), [Jun #2](https://www.openprocessing.org/sketch/478264), 
-[Aaron](https://www.openprocessing.org/sketch/477282), [Maggie](https://www.openprocessing.org/sketch/478268),   
-[John](https://www.openprocessing.org/sketch/477254)      
-[Shuhei](https://www.openprocessing.org/sketch/477075)  
+[Aaron](https://www.openprocessing.org/sketch/477282), [Maggie](https://www.openprocessing.org/sketch/478268), [John](https://www.openprocessing.org/sketch/477254), [Shuhei](https://www.openprocessing.org/sketch/477075),   
 [Christa](https://www.openprocessing.org/sketch/477256)    
 [Jason](https://www.openprocessing.org/sketch/477316)      
 [Chang]()  
