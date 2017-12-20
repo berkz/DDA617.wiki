@@ -41,8 +41,7 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
   
 ###  OpenProcessing sketches:    
 [Jun #1](https://www.openprocessing.org/sketch/478205), [Jun #2](https://www.openprocessing.org/sketch/478264), 
-[Aaron](https://www.openprocessing.org/sketch/477282)   
-[Maggie]( https://www.openprocessing.org/sketch/478179)  
+[Aaron](https://www.openprocessing.org/sketch/477282), [Maggie](https://www.openprocessing.org/sketch/478268),   
 [John](https://www.openprocessing.org/sketch/477254)      
 [Shuhei](https://www.openprocessing.org/sketch/477075)  
 [Christa](https://www.openprocessing.org/sketch/477256)    
@@ -50,4 +49,4 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Chang]()  
   
 ### Final Projects:  
-[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun), [Aaron](https://github.com/AnshuoWu/Languages_Anshuo/wiki/Final-Project-Documentation) 
+[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun), [Aaron](https://github.com/AnshuoWu/Languages_Anshuo/wiki/Final-Project-Documentation), [Maggie](https://github.com/millieminou/Languages_Maggie/wiki/Final-Project-Documentation),  
