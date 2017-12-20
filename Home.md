@@ -47,4 +47,7 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Shuhei](https://www.openprocessing.org/sketch/477075)  
 [Christa](https://www.openprocessing.org/sketch/477256)    
 [Jason](https://www.openprocessing.org/sketch/477316)      
-[Chang]()
+[Chang]()  
+  
+### Final Projects:  
+[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun)
