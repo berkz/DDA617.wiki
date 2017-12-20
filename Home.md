@@ -50,4 +50,4 @@ And [resources](https://github.com/berkz/DDA617/wiki/Resources).
 [Chang]()  
   
 ### Final Projects:  
-[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun)
+[Jun](https://github.com/a619130403/Languages_Jun/wiki/final-project_-Jun), [Aaron](https://github.com/AnshuoWu/Languages_Anshuo/wiki/Final-Project-Documentation) 
